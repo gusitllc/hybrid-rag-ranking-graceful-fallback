@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Hybrid RAG Ranking with Graceful LLM Fallback"
+abstract: >-
+  A technical defensive publication describing a two-stage retrieval ranker in
+  which a deterministic, always-available lexical stage (TF-IDF-style scoring with
+  title and recency boosts) owns the critical path, and an optional language-model
+  re-ranking stage — bounded to a top-K subset and governed by a pre-call budget
+  and an explicit deadline — runs off the critical path and fails open to the
+  deterministic result on any timeout, error, malformed output, invalid permutation,
+  or budget breach, without surfacing that failure to the caller. Published as prior
+  art to keep the technique freely practiceable and unpatentable by others.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-06-25"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive-publication
+  - prior-art
+  - retrieval-augmented-generation
+  - llm-reranking
+  - fail-open
+  - graceful-degradation

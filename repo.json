@@ -1,0 +1,16 @@
+{
+  "name": "hybrid-rag-ranking-graceful-fallback",
+  "description": "Defensive publication: two-stage RAG ranker whose LLM rerank stage fails open to a deterministic base.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "ai-agents",
+    "rag",
+    "llm-reranking",
+    "fail-open",
+    "retrieval",
+    "graceful-degradation"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}
